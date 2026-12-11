@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أنسك للحج والعمرة | رحلتك الإيمانية براحة واطمئنان</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page-title="title_home">
+
+  <!-- الشريط العلوي -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-info">
+        <span class="top-strip-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span data-i18n="top_license">مرخص رسمياً من وزارة الحج والعمرة (رقم 4082)</span>
+        </span>
+        <span class="top-strip-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n-html="top_support">خدمة ضيوف الرحمن (<span dir="ltr">24/7</span>): <span dir="ltr">920004821</span></span>
+        </span>
+      </div>
+      <div class="top-strip-item top-strip-promo" data-i18n="top_promo">موسم 1448هـ — باب التسجيل مفتوح الآن</div>
+    </div>
+  </div>
+
+  <!-- شريط التنقل -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L19 7v13H5V7l7-5z"/>
+            <path d="M5 10h14"/>
+            <path d="M9 20v-6a3 3 0 0 1 6 0v6"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brand_name">أنسك للسياحة الدينية</span>
+          <span class="brand-tagline" data-i18n="brand_tagline">رفيقك الأمين في رحاب الحرمين</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active" data-i18n="nav_home">الرئيسية</a></li>
+        <li><a href="packages.html" class="nav-link" data-i18n="nav_packages">الباقات والأسعار</a></li>
+        <li><a href="guide.html" class="nav-link" data-i18n="nav_guide">دليل المعتمر والحاج</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-switch" id="langToggle" type="button" aria-label="Switch to English">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span class="lang-label">EN</span>
+        </button>
+        <a href="packages.html" class="btn btn-outline btn-sm" data-i18n="btn_browse_packages">تصفح الباقات</a>
+        <button class="btn btn-primary btn-sm" onclick="openConsultModal()" data-i18n="btn_book_consult">احجز استشارة</button>
+        <button class="mobile-toggle" id="mobileMenuToggle" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- الواجهة الرئيسية (Hero Section) -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/images/makkah-hero.jpg" alt="المسجد الحرام في مكة المكرمة عند الفجر" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-pill">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <span data-i18n="hero_pill">خبرة تمتد لأكثر من 15 عاماً في خدمة ضيوف الرحمن</span>
+      </div>
+      <h1 class="hero-title" data-i18n-html="hero_title">رحلتك الإيمانية إلى بيت الله الحرام تبدأ بـ <span>راحة واطمئنان</span></h1>
+      <p class="hero-desc" data-i18n="hero_desc">نعتني بكافة تفاصيل التأشيرة، الإقامة القريبة من الحرمين الشريفين، والتنقلات المريحة مع إشراف شرعي متكامل لتتفرغ تماماً للعبادة والخشوع.</p>
+      <div class="hero-cta-group">
+        <a href="packages.html" class="btn btn-gold">
+          <span data-i18n="hero_cta_primary">استعرض باقات العمرة والحج</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </a>
+        <button class="btn btn-outline-light" onclick="openConsultModal()" data-i18n="hero_cta_secondary">تحدث مع مستشار الرحلات</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط البحث السريع -->
+  <div class="quick-search-wrap">
+    <div class="container">
+      <div class="quick-search-card">
+        <form class="quick-search-form" id="quickSearchForm">
+          <div class="form-group">
+            <label for="searchType" class="form-label" data-i18n="search_type_label">نوع الرحلة</label>
+            <select id="searchType" class="form-control">
+              <option value="all" data-i18n="search_type_all">جميع الباقات</option>
+              <option value="umrah" data-i18n="search_type_umrah">عمرة ميسّرة</option>
+              <option value="ramadan" data-i18n="search_type_ramadan">عمرة رمضان</option>
+              <option value="hajj" data-i18n="search_type_hajj">حج موسم 1448هـ</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="searchMonth" class="form-label" data-i18n="search_month_label">الشهر المفضل</label>
+            <select id="searchMonth" class="form-control">
+              <option value="any" data-i18n="search_month_any">أقرب موعد متاح</option>
+              <option value="rajab" data-i18n="search_month_rajab">رجب</option>
+              <option value="shaban" data-i18n="search_month_shaban">شعبان</option>
+              <option value="ramadan" data-i18n="search_month_ramadan">رمضان المبارك</option>
+              <option value="dhulhijjah" data-i18n="search_month_dhulhijjah">ذو الحجة</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="searchBudget" class="form-label" data-i18n="search_budget_label">الفئة السعرية</label>
+            <select id="searchBudget" class="form-control">
+              <option value="all" data-i18n="search_budget_all">كل الميزانيات</option>
+              <option value="low" data-i18n="search_budget_low">اقتصادية (حتى 5,000 ر.س)</option>
+              <option value="mid" data-i18n="search_budget_mid">متوسطة وفاخرة (5,000 – 12,000 ر.س)</option>
+              <option value="high" data-i18n="search_budget_high">باقات الحج وVIP (+12,000 ر.س)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="searchGuests" class="form-label" data-i18n="search_guests_label">عدد الأفراد</label>
+            <select id="searchGuests" class="form-control">
+              <option data-i18n="search_guests_1">1 – 2 فرد</option>
+              <option data-i18n="search_guests_2">عائلة (3 – 5 أفراد)</option>
+              <option data-i18n="search_guests_3">مجموعة (+6 أفراد)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" data-i18n="search_submit">ابحث عن الباقة</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- شريط الثقة والأرقام -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div class="trust-number" data-counter="18500" data-counter-prefix="+" data-counter-suffix="" data-i18n="trust_1_num">+18,500</div>
+            <div class="trust-label" data-i18n="trust_1_lbl">حاج ومعتمر تشرفنا بخدمتهم</div>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          </div>
+          <div>
+            <div class="trust-number" data-counter="15" data-counter-prefix="" data-counter-suffix="+ عاماً" data-i18n="trust_2_num">15+ عاماً</div>
+            <div class="trust-label" data-i18n="trust_2_lbl">من الخبرة والترخيص الرسمي</div>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div>
+            <div class="trust-number" data-counter="150" data-counter-prefix="50 – " data-counter-suffix="م" data-i18n="trust_3_num">50 – 150م</div>
+            <div class="trust-label" data-i18n="trust_3_lbl">فنادق مختارة على ساحات الحرمين</div>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>
+            <div class="trust-number" data-counter="98.4" data-counter-prefix="" data-counter-suffix="%" data-counter-decimals="1" data-i18n="trust_4_num">98.4%</div>
+            <div class="trust-label" data-i18n="trust_4_lbl">نسبة رضا العائلات وكبار السن</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الباقات المميزة -->
+  <section class="section bg-white bg-pattern" id="featured-packages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="pkg_sec_badge">برامج مختارة بعناية</span>
+        <h2 class="section-title" data-i18n="pkg_sec_title">أبرز باقات الحج والعمرة</h2>
+        <p class="section-subtitle" data-i18n="pkg_sec_sub">صُممت باقاتنا لتجمع بين القرب من المسجد الحرام والمسجد النبوي، والأسعار الواضحة بدون أي رسوم خفية.</p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="تصفية الباقات">
+        <button class="filter-tab active" data-filter="all" data-i18n="filter_all">الكل</button>
+        <button class="filter-tab" data-filter="umrah" data-i18n="filter_umrah">باقات العمرة</button>
+        <button class="filter-tab" data-filter="ramadan" data-i18n="filter_ramadan">عمرة رمضان</button>
+        <button class="filter-tab" data-filter="hajj" data-i18n="filter_hajj">باقات الحج</button>
+      </div>
+
+      <div class="packages-grid" id="packagesGrid" data-limit="3"></div>
+
+      <div style="text-align:center; margin-top: 40px;">
+        <a href="packages.html" class="btn btn-outline" data-i18n="btn_all_packages">عرض جميع الباقات ومقارنة الأسعار</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- لماذا تختارنا؟ -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="why_badge">معاييرنا في الضيافة</span>
+        <h2 class="section-title" data-i18n="why_title">لماذا يثق ضيوف الرحمن بحملة أنسك؟</h2>
+        <p class="section-subtitle" data-i18n="why_sub">لأن رحلة العمر تستحق عناية استثنائية، نهتم بأدق التفاصيل قبل سفرك وحتى عودتك.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="why_1_t">إشراف شرعي متواصل</h3>
+          <p class="feature-desc" data-i18n="why_1_d">مرشدون ودعاة مرافقون لشرح المناسك خطوة بخطوة والإجابة عن الفتاوى خلال الطواف والسعي.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="why_2_t">فنادق قريبة من الحرم</h3>
+          <p class="feature-desc" data-i18n="why_2_d">نلتزم بذكر المسافة الحقيقية بالمتر واسم الفندق بدقة لتسهيل التنقل للصلوات الخمس.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="why_3_t">رعاية خاصة لكبار السن</h3>
+          <p class="feature-desc" data-i18n="why_3_d">توفير الكراسي المتحركة، الغرف القريبة من المصاعد، ومتابعة طبية وإدارية على مدار الساعة.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="why_4_t">إنجاز سريع للتأشيرات</h3>
+          <p class="feature-desc" data-i18n="why_4_d">إصدار تأشيرات العمرة وتصاريح نسك والروضة الشريفة دون عناء المراجعات.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- خطوات الحجز -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="steps_badge">بساطة ووضوح</span>
+        <h2 class="section-title" data-i18n="steps_title">كيف تحجز رحلتك في 4 خطوات؟</h2>
+        <p class="section-subtitle" data-i18n="steps_sub">إجراءات ميسرة تبدأ باختيار الباقة وتنتهي باستقبالك في المطار.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3 class="step-title" data-i18n="step_1_t">اختر الباقة المناسبة</h3>
+          <p class="step-desc" data-i18n="step_1_d">قارن بين برامج العمرة والحج وحدد المدة ومستوى الفندق المناسب لعائلتك.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3 class="step-title" data-i18n="step_2_t">أرسل المستندات</h3>
+          <p class="step-desc" data-i18n="step_2_d">صورة الجواز ساري المفعول والصورة الشخصية عبر الواتساب أو في مكتبنا.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3 class="step-title" data-i18n="step_3_t">إصدار التأشيرة والحجز</h3>
+          <p class="step-desc" data-i18n="step_3_d">نستخرج التأشيرة وتذاكر الطيران المؤكدة ونرسل لك ملف الرحلة الكامل.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3 class="step-title" data-i18n="step_4_t">الاستقبال والمرافقة</h3>
+          <p class="step-desc" data-i18n="step_4_d">يستقبلك فريقنا في المطار ويرافقك في مكة والمدينة حتى العودة بسلام.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء المعتمرين والحجاج -->
+  <section class="section bg-ivory bg-pattern">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="testi_badge">تجارب حقيقية</span>
+        <h2 class="section-title" data-i18n="testi_title">ماذا قال ضيوفنا عن رحلتهم معنا؟</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5/5">★★★★★</div>
+          <p class="testimonial-text" data-i18n="testi_1_q">"رافقت والدي ووالدتي في عمرة الصفوة، وكان التنظيم فوق الممتاز. الفندق فعلاً على ساحة الحرم ووفروا لنا كراسي متحركة ومرافقاً منذ لحظة الوصول لجدة."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">أ.م</div>
+            <div>
+              <div class="author-name" data-i18n="testi_1_n">أحمد المنصور</div>
+              <div class="author-trip" data-i18n="testi_1_t">عمرة الصفوة الذهبية — رجب</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5/5">★★★★★</div>
+          <p class="testimonial-text" data-i18n="testi_2_q">"أكثر ما أراحنا هو الصدق في المواعيد واسم الفندق الفعلي، والمرشد الديني كان يشرح لنا مناسك العمرة بهدوء ويسر دون استعجال."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">س.ع</div>
+            <div>
+              <div class="author-name" data-i18n="testi_2_n">أم عبدالله السالم</div>
+              <div class="author-trip" data-i18n="testi_2_t">عمرة السكينة العائلية</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5/5">★★★★★</div>
+          <p class="testimonial-text" data-i18n="testi_3_q">"حج العام الماضي مع حملة أنسك كان من أيسر أيام حياتي؛ المخيمات نظيفة ومكيفة والتنقل بقطار المشاعر وفّر علينا مشقة كبيرة."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">خ.د</div>
+            <div>
+              <div class="author-name" data-i18n="testi_3_n">د. خالد الدوسري</div>
+              <div class="author-trip" data-i18n="testi_3_t">باقة حج الضيافة VIP</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأسئلة الشائعة -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge" data-i18n="faq_badge">استفسارات شائعة</span>
+        <h2 class="section-title" data-i18n="faq_title">أسئلة تهمك قبل الحجز</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question">
+            <span data-i18n="faq_1_q">ما هي المستندات المطلوبة لإصدار تأشيرة العمرة؟</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" style="max-height: 160px;">
+            <div class="faq-answer-inner" data-i18n="faq_1_a">جواز سفر ساري المفعول لمدة لا تقل عن 6 أشهر من تاريخ السفر، وصورة شخصية حديثة بخلفية بيضاء، مع إمكانية إنهاء كافة الإجراءات إلكترونياً خلال 48 ساعة.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_2_q">هل يمكن تعديل موعد السفر أو تخصيص باقة لعائلة كاملة؟</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq_2_a">نعم بالتأكيد، نوفر برامج مرنة للعائلات والمجموعات مع إمكانية اختيار عدد الليالي في مكة والمدينة ونوع الغرف المتصلة أو الأجنحة الفندقية.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_3_q">هل يتوفر مرافق خاص لكبار السن وأصحاب الاحتياجات؟</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq_3_a">نعم، نوفر كراسي متحركة مجانية وخدمة الدافع المعتمد في الطواف والسعي عند الطلب، بالإضافة لاختيار فنادق بمصاعد قريبة من الساحات.</div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-i18n="faq_4_q">هل الأسعار المعروضة شاملة للضريبة والتأمين الطبي؟</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner" data-i18n="faq_4_a">جميع الأسعار تشمل التأمين الطبي الشامل وضريبة القيمة المضافة والرسوم الفندقية المعلنة دون أي رسوم مفاجئة عند الوصول.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- بانر الدعوة للتواصل -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2 data-i18n="cta_title">هل تحتاج مساعدة في اختيار الباقة الأنسب لك أو لوالديك؟</h2>
+          <p data-i18n="cta_desc">تواصل مع مستشار الرحلات الدينية مجاناً لنرشح لك أنسب برنامج حسب ميزانيتك وموعد سفرك.</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-gold" onclick="openConsultModal()" data-i18n="cta_btn_1">اطلب استشارة مجانية</button>
+          <a href="guide.html" class="btn btn-outline-light" data-i18n="cta_btn_2">اقرأ دليل المناسك</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <div class="brand-mark">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L19 7v13H5V7l7-5z"/><path d="M5 10h14"/></svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color:#fff;" data-i18n="brand_name">أنسك للسياحة الدينية</span>
+              <span class="brand-tagline" style="color:var(--gold-light);" data-i18n="footer_license">ترخيص وزارة الحج والعمرة #4082</span>
+            </div>
+          </div>
+          <p style="font-size:0.92rem; color:rgba(255,255,255,0.75);" data-i18n="footer_about">مؤسسة مرخصة لتنظيم رحلات الحج والعمرة والزيارة بأعلى معايير الضيافة والأمانة والوضوح.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer_col_1">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">الصفحة الرئيسية</a></li>
+            <li><a href="packages.html" data-i18n="nav_packages">الباقات والأسعار</a></li>
+            <li><a href="guide.html" data-i18n="nav_guide">دليل المعتمر والحاج</a></li>
+            <li><a href="contact.html" data-i18n="nav_contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer_col_2">خدماتنا</h4>
+          <ul class="footer-links">
+            <li><a href="packages.html?type=umrah" data-i18n="footer_srv_1">عمرة الأفراد والعائلات</a></li>
+            <li><a href="packages.html?type=ramadan" data-i18n="footer_srv_2">برامج شهر رمضان</a></li>
+            <li><a href="packages.html?type=hajj" data-i18n="footer_srv_3">حملات الحج الرسمية</a></li>
+            <li><a href="guide.html#visas" data-i18n="footer_srv_4">تأشيرات الزيارة والعمرة</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer_col_3">معلومات التواصل</h4>
+          <ul class="footer-links">
+            <li data-i18n-html="footer_phone">الهاتف الموحد: <span dir="ltr">920004821</span></li>
+            <li data-i18n-html="footer_wa">واتساب: <span dir="ltr" style="display:inline-block;">+966 50 123 4567</span></li>
+            <li data-i18n="footer_email">البريد: info@onsuktravel.com</li>
+            <li data-i18n="footer_hours">ساعات العمل: 9 ص – 10 م يومياً</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 أنسك للسياحة الدينية — جميع الحقوق محفوظة.</span>
+        <span data-i18n="footer_reg">سجل تجاري رقم 1010482910 — مرخصة لخدمة ضيوف الرحمن</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر واتساب العائم -->
+  <a href="https://wa.me/966501234567" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span data-i18n="wa_float">تواصل واتساب</span>
+  </a>
+
+  <!-- نافذة تفاصيل الباقة -->
+  <div class="modal-backdrop" id="detailsModal" role="dialog" aria-modal="true" aria-labelledby="detailsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title" id="detailsModalTitle" data-i18n="modal_details_title">تفاصيل الباقة</h3>
+        <button class="modal-close" onclick="closeModal('detailsModal')" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" id="detailsModalContent"></div>
+    </div>
+  </div>
+
+  <!-- نافذة طلب حجز / استشارة -->
+  <div class="modal-backdrop" id="consultModal" role="dialog" aria-modal="true" aria-labelledby="consultModalTitle">
+    <div class="modal-card" style="width:min(520px, 100%);">
+      <div class="modal-header">
+        <h3 class="modal-title" id="consultModalTitle" data-i18n="modal_consult_title">حجز استشارة أو طلب باقة</h3>
+        <button class="modal-close" onclick="closeModal('consultModal')" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="consultForm" style="display:flex; flex-direction:column; gap:14px;">
+          <div class="form-group">
+            <label for="consultPackage" class="form-label" data-i18n="modal_pkg_lbl">الباقة المطلوبة</label>
+            <input type="text" id="consultPackage" class="form-control" readonly />
+          </div>
+          <div class="form-group">
+            <label for="consultName" class="form-label" data-i18n="modal_name_lbl">الاسم الكامل</label>
+            <input type="text" id="consultName" class="form-control" data-i18n-placeholder="modal_name_ph" placeholder="مثال: محمد العبدالله" required />
+          </div>
+          <div class="form-group">
+            <label for="consultPhone" class="form-label" data-i18n="modal_phone_lbl">رقم الجوال / الواتساب</label>
+            <input type="tel" id="consultPhone" class="form-control" placeholder="05XXXXXXXX" required />
+          </div>
+          <div class="form-group">
+            <label for="consultNotes" class="form-label" data-i18n="modal_notes_lbl">عدد المسافرين وملاحظات إضافية</label>
+            <textarea id="consultNotes" class="form-control" style="height:90px; padding-top:10px;" data-i18n-placeholder="modal_notes_ph" placeholder="مثال: 3 أشخاص، نحتاج كرسي متحرك للوالدة"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; margin-top:6px;" data-i18n="modal_submit">إرسال الطلب الآن</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
